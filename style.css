@@ -283,6 +283,9 @@ nav a:hover {
 .project-card h4 {
     margin-bottom: 10px;
 }
+.project-card .btn {
+    margin-top: 15px;
+}
 
 /* Project Button */
 
@@ -553,3 +556,27 @@ html {
     }
 
 }
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 15px;
+    margin-top: 20px;
+}
+
+.social-links .btn {
+    display: inline-block;
+    background-color: #38bdf8;
+    color: #0f172a;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    font-weight: bold;
+    text-align: center;
+}
+
+.social-links .btn:hover {
+    background-color: white;
+}
+
